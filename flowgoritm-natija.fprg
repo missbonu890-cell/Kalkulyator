@@ -1,0 +1,54 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="flowgoritm-natija"/>
+        <attribute name="authors" value="hp"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-18 11:23:35 TO"/>
+        <attribute name="created" value="aHA7REVTS1RPUC1UTjcxQTNWOzIwMjYtMTItMTg7MTE6MTQ6NDEgVE87MjU1MQ=="/>
+        <attribute name="edited" value="aHA7REVTS1RPUC1UTjcxQTNWOzIwMjYtMTItMTg7MTE6MjM6MzUgVE87MTsyNjYy"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, b, natija" type="Real" array="False" size=""/>
+            <declare name="amal" type="String" array="False" size=""/>
+            <output expression="&quot;1-sonni kiriting&quot;" newline="True"/>
+            <input variable="a"/>
+            <output expression="&quot;2-sonni kiriting&quot;" newline="True"/>
+            <input variable="b"/>
+            <output expression="&quot;Amalni kiriting (+, -. *, /)&quot;" newline="True"/>
+            <input variable="amal"/>
+            <if expression="amal = &quot;+&quot;">
+                <then>
+                    <assign variable="natija" expression="a+b"/>
+                </then>
+                <else>
+                    <if expression="amal = &quot;-&quot;">
+                        <then>
+                            <assign variable="natija" expression="a-b"/>
+                        </then>
+                        <else>
+                            <if expression="amal = &quot;*&quot;">
+                                <then>
+                                    <assign variable="natija" expression="a*b"/>
+                                </then>
+                                <else>
+                                    <if expression="amal = &quot;/&quot;">
+                                        <then>
+                                            <assign variable="natija" expression="a/b"/>
+                                        </then>
+                                        <else>
+                                            <output expression="&quot;Noto'g'ri amal&quot;" newline="True"/>
+                                        </else>
+                                    </if>
+                                </else>
+                            </if>
+                        </else>
+                    </if>
+                </else>
+            </if>
+            <output expression="natija" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
